@@ -11,7 +11,7 @@ import {
   EDUCATION,
   EXPERIENCE,
 } from "@/lib/content/experience";
-import { PERSON } from "@/lib/site-config";
+import { PERSON, asset } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "About",
@@ -52,7 +52,7 @@ export default function AboutPage() {
           <FadeIn>
             <div className="overflow-hidden rounded-lg border border-border">
               <Image
-                src="/images/people/felix-odhiambo.png"
+                src={asset("/images/people/felix-odhiambo.png")}
                 alt="Portrait of Felix Ogutu Odhiambo"
                 width={497}
                 height={502}

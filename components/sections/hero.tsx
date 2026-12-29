@@ -3,7 +3,7 @@ import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { HeroReveal } from "@/components/hero-reveal";
-import { PERSON } from "@/lib/site-config";
+import { PERSON, asset } from "@/lib/site-config";
 
 export function Hero() {
   return (
@@ -50,7 +50,7 @@ export function Hero() {
             <div className="absolute -inset-3 -z-10 rounded-lg border border-primary/20" />
             <div className="overflow-hidden rounded-lg border border-border bg-card">
               <Image
-                src="/images/people/felix-odhiambo.png"
+                src={asset("/images/people/felix-odhiambo.png")}
                 alt="Portrait of Felix Ogutu Odhiambo"
                 width={497}
                 height={502}

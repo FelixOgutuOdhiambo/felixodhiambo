@@ -1,3 +1,6 @@
+/** Prefix a /public asset path with the GitHub Pages base path. */
+export const asset = (path: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
+
 export const SITE_NAME = "Felix Ogutu Odhiambo";
 export const SITE_URL = "https://felixogutuodhiambo.github.io/felixodhiambo";
 

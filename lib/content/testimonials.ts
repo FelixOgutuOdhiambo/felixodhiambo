@@ -1,3 +1,4 @@
+import { asset } from "@/lib/site-config";
 export type Testimonial = {
   quote: string;
   name: string;
@@ -15,7 +16,7 @@ export const TESTIMONIALS: Testimonial[] = [
     title: "Head of Procurement",
     company: "Astral Aviation Ltd",
     companyUrl: "https://astral-aviation.com/",
-    avatar: "/images/people/dharmendra-vara.png",
+    avatar: asset("/images/people/dharmendra-vara.png"),
   },
   {
     quote:
@@ -24,6 +25,6 @@ export const TESTIMONIALS: Testimonial[] = [
     title: "Commercial Director",
     company: "SAFE AIR COMPANY",
     companyUrl: "https://www.safeair.co.ke/",
-    avatar: "/images/people/charles-simiyu.png",
+    avatar: asset("/images/people/charles-simiyu.png"),
   },
 ];
