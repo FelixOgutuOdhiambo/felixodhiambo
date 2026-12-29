@@ -12,6 +12,7 @@ import {
   EXPERIENCE,
 } from "@/lib/content/experience";
 import { PERSON, asset } from "@/lib/site-config";
+import { YearsExperience } from "@/components/years-experience";
 
 export const metadata: Metadata = {
   title: "About",
@@ -44,7 +45,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="About"
         title="A data ecosystem specialist, grounded in airline operations"
-        description="5.5 years building, maintaining and exploring aviation data, from safety and cargo operations to network planning and revenue management."
+        description={`${PERSON.yearsExperience} years building, maintaining and exploring aviation data, from safety and cargo operations to network planning and revenue management.`}
       />
 
       <section className="border-b border-border">
@@ -64,7 +65,7 @@ export default function AboutPage() {
           <FadeIn delay={0.1} className="space-y-4 text-pretty">
             <p className="text-lg text-foreground/90">
               I&apos;m a data ecosystem specialist based in{" "}
-              {PERSON.location}, with {PERSON.yearsExperience} years of
+              {PERSON.location}, with <YearsExperience /> years of
               end-to-end work in aviation data: engineering, data quality,
               data science, analysis and dashboards.
             </p>

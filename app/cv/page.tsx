@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { YearsExperience } from "@/components/years-experience";
 import Link from "next/link";
 import { Download } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
@@ -51,7 +52,8 @@ export default function CvPage() {
       <section className="border-b border-border">
         <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
           <p className="text-pretty text-foreground/90">
-            {PERSON.positioning} {PERSON.supportingCopy}
+            {PERSON.positioning} <YearsExperience /> years{" "}
+            {PERSON.supportingCopy}
           </p>
         </div>
       </section>

@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { HeroReveal } from "@/components/hero-reveal";
 import { PERSON, asset } from "@/lib/site-config";
+import { YearsExperience } from "@/components/years-experience";
 
 export function Hero() {
   return (
@@ -30,7 +31,7 @@ export function Hero() {
             </p>
 
             <p className="mt-4 max-w-xl text-base text-pretty text-muted-foreground">
-              {PERSON.supportingCopy}
+              <YearsExperience /> years {PERSON.supportingCopy}
             </p>
 
             <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -60,7 +61,7 @@ export function Hero() {
             </div>
             <div className="absolute -bottom-5 -left-5 rounded-md border border-border bg-card px-4 py-3 shadow-sm">
               <p className="font-serif text-2xl font-medium leading-none">
-                {PERSON.yearsExperience}
+                <YearsExperience />
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
                 Years in aviation data

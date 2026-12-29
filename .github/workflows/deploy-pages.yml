@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Rebuild monthly so years of experience in page text stays current
+    - cron: "0 3 1 * *"
 
 permissions:
   contents: read
