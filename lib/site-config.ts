@@ -3,19 +3,19 @@ export const SITE_URL = "https://www.felixodhiambo.com";
 
 export const PERSON = {
   name: "Felix Ogutu Odhiambo",
-  role: "Aviation Analytics & Network Planning Professional",
+  role: "Data Ecosystem Specialist, Aviation",
   location: "Nairobi, Kenya",
   email: "felixogutu889@gmail.com",
   yearsExperience: 5,
   positioning:
-    "Aviation analytics professional turning network, revenue, and commercial data into decisions that improve performance.",
+    "I turn airline data into decisions, end to end: pipelines, data quality, models and dashboards.",
   supportingCopy:
-    "Five-plus years across airline network planning, revenue management, and cargo analytics, analysing 2M-3M+ operational and commercial records a year to build the forecasting models, dashboards, and business cases operators act on.",
+    "5.5 years across flight operations, safety, maintenance, cargo, commercial, revenue management and network planning, working with 10M+ records a year at Jambojet and 5M+ at Astral Aviation.",
 } as const;
 
 export const SOCIAL_LINKS = {
   github: "https://github.com/FelixOgutuOdhiambo",
-  linkedin: "https://www.linkedin.com/in/felixogutu889",
+  linkedin: "https://www.linkedin.com/in/felixogutuodhiambo",
   whatsapp: "https://wa.me/254799311741",
 } as const;
 

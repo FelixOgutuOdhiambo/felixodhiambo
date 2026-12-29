@@ -29,7 +29,7 @@ const CHANNELS = [
   {
     icon: LinkedinIcon,
     label: "LinkedIn",
-    value: "linkedin.com/in/felixogutu889",
+    value: "linkedin.com/in/felixogutuodhiambo",
     href: SOCIAL_LINKS.linkedin,
   },
   {

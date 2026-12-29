@@ -17,7 +17,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     start: "Dec 2023",
     end: "Present",
     highlights: [
-      "Analyse 3M+ passenger, booking, scheduling, operational and commercial records annually to identify demand patterns, network opportunities, capacity constraints, route performance drivers and revenue improvement opportunities.",
+      "Analyse 10M+ passenger, booking, scheduling, operational and commercial records annually to identify demand patterns, network opportunities, capacity constraints, route performance drivers and revenue improvement opportunities.",
       "Develop demand forecasting, predictive and scenario models supporting capacity allocation, frequency optimisation, schedule adjustments, route development, seasonal planning and commercial decision-making.",
       "Evaluate booking trends, passenger demand, load factors, aircraft utilisation, RASK, route profitability, schedule performance and operational reliability to support network and revenue optimisation.",
       "Develop automated Power BI dashboards, KPI frameworks and analytical workflows, reducing reporting turnaround time by 40%+ and strengthening visibility of network, commercial and operational performance.",
@@ -32,6 +32,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     start: "Sep 2021",
     end: "Nov 2023",
     highlights: [
+      "Worked with 5M+ operational records a year, cutting reporting turnaround by 35% and improving data quality by 20%.",
       "Elevated safety standards by 25% through rigorous analysis of Safety Management Systems (SMS) data and the creation of performance metrics, KPIs, and dynamic dashboards using Tableau and MS Excel.",
       "Developed and deployed an R script for efficient data mining, cleaning, and population of 1,500+ rows of delay data from in-house operational messages.",
       "Enhanced operational efficiency by automating the manual load sheet calculation process, saving 30 minutes per flight using MS Excel automation techniques.",
