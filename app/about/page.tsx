@@ -52,10 +52,10 @@ export default function AboutPage() {
           <FadeIn>
             <div className="overflow-hidden rounded-lg border border-border">
               <Image
-                src={asset("/images/people/felix-odhiambo.png")}
+                src={asset("/images/people/felix-odhiambo.jpg")}
                 alt="Portrait of Felix Ogutu Odhiambo"
-                width={497}
-                height={502}
+                width={800}
+                height={1000}
                 className="aspect-[4/5] w-full object-cover"
               />
             </div>

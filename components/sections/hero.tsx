@@ -50,10 +50,10 @@ export function Hero() {
             <div className="absolute -inset-3 -z-10 rounded-lg border border-primary/20" />
             <div className="overflow-hidden rounded-lg border border-border bg-card">
               <Image
-                src={asset("/images/people/felix-odhiambo.png")}
+                src={asset("/images/people/felix-odhiambo.jpg")}
                 alt="Portrait of Felix Ogutu Odhiambo"
-                width={497}
-                height={502}
+                width={800}
+                height={1000}
                 priority
                 className="aspect-[4/5] w-full object-cover"
               />
