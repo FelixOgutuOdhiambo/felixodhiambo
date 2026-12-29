@@ -10,18 +10,19 @@ export type ExperienceItem = {
 
 export const EXPERIENCE: ExperienceItem[] = [
   {
-    role: "Network Planning & Analytics Specialist / Network Data Scientist",
+    role: "Network Data Scientist / Network Analyst",
     company: "JamboJet",
     companyUrl: "https://www.jambojet.com/",
     location: "Nairobi, Kenya",
     start: "Dec 2023",
     end: "Present",
     highlights: [
-      "Analyse 10M+ passenger, booking, scheduling, operational and commercial records annually to identify demand patterns, network opportunities, capacity constraints, route performance drivers and revenue improvement opportunities.",
-      "Develop demand forecasting, predictive and scenario models supporting capacity allocation, frequency optimisation, schedule adjustments, route development, seasonal planning and commercial decision-making.",
-      "Evaluate booking trends, passenger demand, load factors, aircraft utilisation, RASK, route profitability, schedule performance and operational reliability to support network and revenue optimisation.",
-      "Develop automated Power BI dashboards, KPI frameworks and analytical workflows, reducing reporting turnaround time by 40%+ and strengthening visibility of network, commercial and operational performance.",
-      "Partner with Revenue Management, Commercial, Finance, Operations, Engineering and senior stakeholders to translate complex analytical findings into business cases, network actions and measurable recommendations.",
+      "Schedule planning: build optimisation and scenario models for a Q400 fleet across 10 routes and a nine-month horizon, helping raise scheduling efficiency by 15% and aircraft utilisation to 10 block hours a day.",
+      "Forecasting: build demand models in Python (regression, clustering) on 10M+ booking, fare and operational records a year, at 95% forecast accuracy, capturing an 8% rise in seasonal demand.",
+      "Route economics: model RASK, CASK and load factor by route, guiding capacity reallocation worth a 10% increase in revenue; built 3 route-launch business cases with market sizing and P&L scenarios.",
+      "Data platform and BI: designed a governed reporting stack in SQL, Python, Microsoft Fabric and Power BI with automated validation, cutting reporting turnaround by 40%+.",
+      "Punctuality: analyse delays and disruption with Operations and Maintenance, contributing to a 5% gain in on-time performance and 7% faster turnarounds.",
+      "Partnering: work with 7 departments, including fare classification and fare-rule tests for Revenue Management, SQL quality assurance for IT and Finance, and CORSIA emissions leadership.",
     ],
   },
   {
@@ -32,10 +33,12 @@ export const EXPERIENCE: ExperienceItem[] = [
     start: "Sep 2021",
     end: "Nov 2023",
     highlights: [
-      "Worked with 5M+ operational records a year, cutting reporting turnaround by 35% and improving data quality by 20%.",
-      "Elevated safety standards by 25% through rigorous analysis of Safety Management Systems (SMS) data and the creation of performance metrics, KPIs, and dynamic dashboards using Tableau and MS Excel.",
-      "Developed and deployed an R script for efficient data mining, cleaning, and population of 1,500+ rows of delay data from in-house operational messages.",
-      "Enhanced operational efficiency by automating the manual load sheet calculation process, saving 30 minutes per flight using MS Excel automation techniques.",
+      "Analysed 5M+ flight, fuel, cargo and emissions records a year in SQL, R, Excel and Tableau, cutting reporting turnaround by 35%.",
+      "Led a data-quality programme (validation rules, reconciliation, ownership) that lifted reporting accuracy by 20%+ across 10 operational datasets.",
+      "Automated 8 recurring reports with IT, Internal Audit and department heads, reducing manual reporting work by 40%.",
+      "Built an Excel load-sheet tool that saved about 30 minutes per flight across 806 flights a month.",
+      "Led CORSIA data standards and reporting for 6 aircraft and 7 international routes, and trained 20 staff across 4 departments.",
+      "Structured 1,500+ delay records in R and helped set up flight data monitoring, contributing to a 25% improvement in safety performance.",
     ],
   },
   {
@@ -46,8 +49,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     start: "May 2021",
     end: "Aug 2021",
     highlights: [
-      "Engineered a data error detection system using Microsoft Excel macros, reducing data inaccuracies by 50%.",
-      "Implemented a system to assign numerical values to critical functions, resulting in a 10% increase in data collection accuracy.",
+      "Built validation checks that cut data errors by 50%, and automated 10 recurring reports in R and Excel.",
     ],
   },
 ];
@@ -75,11 +77,15 @@ export type Certification = {
 };
 
 export const CERTIFICATIONS: Certification[] = [
-  { name: "IATA Network, Fleet & Schedule Planning", provider: "IATA" },
+  {
+    name: "Network, Fleet & Schedule Planning (passed with distinction)",
+    provider: "IATA",
+  },
+  { name: "Airline Planning Workshop", provider: "Boeing" },
   {
     name: "Google Data Analytics Professional Certificate",
     provider: "Google via Coursera",
     url: "https://www.coursera.org/account/accomplishments/verify/DSHCLUW3C7Z6",
   },
-  { name: "Microsoft Fabric Analyst in a Day", provider: "Microsoft" },
+  { name: "Fabric Analyst in a Day", provider: "Royal Cyber" },
 ];
