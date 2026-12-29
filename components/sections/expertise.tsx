@@ -5,32 +5,32 @@ import { FadeIn } from "@/components/fade-in";
 const GROUPS = [
   {
     icon: BarChart3,
-    title: "Data & Analytics",
+    title: "Build & maintain data",
     items: [
-      "Statistical analysis",
-      "KPI & dashboard design (Tableau, Power BI)",
-      "Data mining, cleaning & automation (R, Excel)",
-      "Business & performance reporting",
+      "Pipelines and models (SQL, Python, PySpark, Microsoft Fabric)",
+      "Data quality, governance and error detection",
+      "Automated KPI dashboards (Power BI, DAX, Tableau)",
+      "Data mining, cleaning and automation (R, Excel)",
     ],
   },
   {
     icon: Plane,
-    title: "Aviation Analytics",
+    title: "Explore & model",
     items: [
+      "Demand forecasting and scenario models",
+      "Regression, clustering and fare testing",
+      "Statistical analysis and evaluation",
       "Network & commercial analytics",
-      "Safety Management System (SMS) analytics",
-      "Operations performance & turnaround analysis",
-      "Flight schedule planning (Azure)",
     ],
   },
   {
     icon: Compass,
-    title: "Decision Support",
+    title: "Aviation decisions",
     items: [
-      "Market & demand trend monitoring",
-      "On-time performance (OTP) reporting",
-      "Sustainability & emissions analytics",
-      "Data quality & error detection systems",
+      "Network, fleet and schedule planning",
+      "Revenue management and route profitability",
+      "Safety (SMS, flight data monitoring) and OTP",
+      "CORSIA and emissions analytics",
     ],
   },
 ];
@@ -41,8 +41,8 @@ export function Expertise() {
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Expertise"
-          title="Where data meets aviation decisions"
-          description="Capability built across airline network planning, safety analytics, and independent sustainability research, not a generic data-science toolkit."
+          title="The whole data ecosystem, applied to aviation"
+          description="I build the data, keep it trustworthy, model it, and turn it into decisions airline teams act on."
         />
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

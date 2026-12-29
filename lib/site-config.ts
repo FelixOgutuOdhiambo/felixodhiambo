@@ -6,7 +6,7 @@ export const PERSON = {
   role: "Data Ecosystem Specialist, Aviation",
   location: "Nairobi, Kenya",
   email: "felixogutu889@gmail.com",
-  yearsExperience: 5,
+  yearsExperience: 5.5,
   positioning:
     "I turn airline data into decisions, end to end: pipelines, data quality, models and dashboards.",
   supportingCopy:

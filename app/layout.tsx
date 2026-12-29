@@ -31,25 +31,39 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} · Aviation Analytics Professional`,
+    default: `${SITE_NAME} · Data Ecosystem Specialist, Aviation`,
     template: `%s · ${SITE_NAME}`,
   },
   description:
-    "Felix Ogutu Odhiambo is an aviation analytics professional turning network, operations, and commercial data into decisions that improve performance.",
+    "Felix Ogutu Odhiambo is a senior data ecosystem specialist in aviation: data engineering, data science and BI across network planning, revenue management, operations, safety and CORSIA emissions. Microsoft Fabric, Python, SQL, Power BI.",
   authors: [{ name: SITE_NAME }],
+  keywords: [
+    "Data Ecosystem Specialist",
+    "Aviation Data Scientist",
+    "Aviation Data Engineer",
+    "Airline Network Planning Analyst",
+    "Revenue Management Analytics",
+    "Business Intelligence",
+    "Microsoft Fabric",
+    "Power BI",
+    "Python",
+    "SQL",
+    "CORSIA",
+    "Nairobi",
+  ],
   openGraph: {
     type: "website",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: `${SITE_NAME} · Aviation Analytics Professional`,
+    title: `${SITE_NAME} · Data Ecosystem Specialist, Aviation`,
     description:
-      "Turning network, operations, and commercial data into decisions that improve performance.",
+      "Aviation data engineering, data science and BI: turning network, revenue, operations and emissions data into decisions.",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_NAME} · Aviation Analytics Professional`,
+    title: `${SITE_NAME} · Data Ecosystem Specialist, Aviation`,
     description:
-      "Turning network, operations, and commercial data into decisions that improve performance.",
+      "Aviation data engineering, data science and BI: turning network, revenue, operations and emissions data into decisions.",
   },
 };
 

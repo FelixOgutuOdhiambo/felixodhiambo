@@ -60,10 +60,10 @@ export function Hero() {
             </div>
             <div className="absolute -bottom-5 -left-5 rounded-md border border-border bg-card px-4 py-3 shadow-sm">
               <p className="font-serif text-2xl font-medium leading-none">
-                {PERSON.yearsExperience}+
+                {PERSON.yearsExperience}
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
-                Years in aviation analytics
+                Years in aviation data
               </p>
             </div>
           </HeroReveal>

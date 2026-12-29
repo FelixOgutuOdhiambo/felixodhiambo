@@ -2,10 +2,10 @@ import { Metric } from "@/components/metric";
 import { FadeIn } from "@/components/fade-in";
 
 const METRICS = [
-  { value: "5+", label: "Years in aviation data & analytics" },
+  { value: "10M+", label: "Records a year in airline pipelines and models" },
+  { value: "15%", label: "Scheduling efficiency from forecasting and scenario models" },
+  { value: "40%", label: "Faster reporting with automated Power BI" },
   { value: "25%", label: "Improvement in safety KPI reporting (SMS)" },
-  { value: "15%", label: "Scheduling efficiency gained via Azure-based planning" },
-  { value: "1,500+", label: "Delay records mined and automated with R" },
 ];
 
 export function ProofStrip() {

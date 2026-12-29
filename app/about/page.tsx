@@ -19,13 +19,32 @@ export const metadata: Metadata = {
     "Background, experience, and education behind Felix Ogutu Odhiambo's work in aviation analytics.",
 };
 
+const IKIGAI = [
+  {
+    title: "What I love",
+    body: "Finding the story in messy operational data and making it trustworthy.",
+  },
+  {
+    title: "What I'm good at",
+    body: "Building data end to end: pipelines, data quality, models and dashboards.",
+  },
+  {
+    title: "What aviation needs",
+    body: "Numbers that network, revenue, safety and sustainability teams can act on.",
+  },
+  {
+    title: "What I deliver",
+    body: "Measured results: 15% better scheduling, 40% faster reporting, 10M+ records a year.",
+  },
+];
+
 export default function AboutPage() {
   return (
     <>
       <PageHeader
         eyebrow="About"
-        title="Analytics grounded in operations, not just spreadsheets"
-        description="Five-plus years turning aviation data into decisions, from a Nairobi-based analytics internship to network planning for a regional airline."
+        title="A data ecosystem specialist, grounded in airline operations"
+        description="5.5 years building, maintaining and exploring aviation data, from safety and cargo operations to network planning and revenue management."
       />
 
       <section className="border-b border-border">
@@ -44,10 +63,10 @@ export default function AboutPage() {
 
           <FadeIn delay={0.1} className="space-y-4 text-pretty">
             <p className="text-lg text-foreground/90">
-              I&apos;m an aviation analytics professional based in{" "}
-              {PERSON.location}, with {PERSON.yearsExperience}+ years working
-              across data analysis, safety performance, and network planning
-              in East African aviation.
+              I&apos;m a data ecosystem specialist based in{" "}
+              {PERSON.location}, with {PERSON.yearsExperience} years of
+              end-to-end work in aviation data: engineering, data quality,
+              data science, analysis and dashboards.
             </p>
             <p className="text-muted-foreground">
               I hold a Bachelor of Applied Science in Statistics from{" "}
@@ -59,10 +78,10 @@ export default function AboutPage() {
               manual reporting processes.
             </p>
             <p className="text-muted-foreground">
-              Since December 2023, I&apos;ve worked as a Network Analyst at
-              JamboJet, monitoring market trends, reporting on-time
-              performance, and coordinating multi-month flight schedules on
-              Azure. Alongside my employed work, I built an independent
+              Since December 2023, I&apos;ve worked as a Network Data
+              Scientist at JamboJet, working with 10M+ records a year to
+              forecast demand, shape schedules and routes, support revenue
+              management and lead CORSIA reporting. Alongside my employed work, I built an independent
               research pipeline analysing CO₂ emissions across European
               aviation using public Eurocontrol data. See the{" "}
               <Link
@@ -74,6 +93,20 @@ export default function AboutPage() {
               .
             </p>
           </FadeIn>
+        </div>
+      </section>
+
+      <section className="border-b border-border">
+        <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
+          <SectionHeader eyebrow="Why I do this" title="Where my work comes together" />
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {IKIGAI.map((item) => (
+              <div key={item.title} className="rounded-lg border border-border bg-card p-5">
+                <p className="font-serif text-lg font-medium">{item.title}</p>
+                <p className="mt-2 text-sm text-muted-foreground">{item.body}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

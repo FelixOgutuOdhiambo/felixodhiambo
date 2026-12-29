@@ -19,9 +19,9 @@ export function FinalCta() {
             Have data that should be driving better decisions?
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-pretty text-oat/70">
-            Open to consulting engagements, analytics roles, and
-            collaboration on aviation, network, and sustainability data
-            projects.
+            Happy to talk about senior data roles, consulting and
+            collaboration across data engineering, data science and
+            aviation analytics.
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <Button asChild size="lg">
