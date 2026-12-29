@@ -40,7 +40,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=
 SUPABASE_SERVICE_ROLE_KEY=
 
 # Public site URL, used for metadata and OG tags
-NEXT_PUBLIC_SITE_URL=https://www.felixodhiambo.com
+NEXT_PUBLIC_SITE_URL=https://felixogutuodhiambo.github.io/felixodhiambo
 ```
 
 Add the same variables in Vercel's project settings for production/preview.

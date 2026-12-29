@@ -1,5 +1,5 @@
 export const SITE_NAME = "Felix Ogutu Odhiambo";
-export const SITE_URL = "https://www.felixodhiambo.com";
+export const SITE_URL = "https://felixogutuodhiambo.github.io/felixodhiambo";
 
 export const PERSON = {
   name: "Felix Ogutu Odhiambo",
