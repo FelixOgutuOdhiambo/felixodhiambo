@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { WhyWorkWithMe } from "@/components/sections/why-work-with-me";
 import { PageHeader } from "@/components/page-header";
 import { SectionHeader } from "@/components/section-header";
 import { FadeIn } from "@/components/fade-in";
@@ -110,6 +111,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <WhyWorkWithMe />
 
       <section className="border-b border-border bg-muted/30">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">

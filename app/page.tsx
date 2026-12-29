@@ -5,6 +5,7 @@ import { Expertise } from "@/components/sections/expertise";
 import { SelectedProjects } from "@/components/sections/selected-projects";
 import { SignatureData } from "@/components/sections/signature-data";
 import { Testimonials } from "@/components/sections/testimonials";
+import { WhyWorkWithMe } from "@/components/sections/why-work-with-me";
 import { FinalCta } from "@/components/sections/final-cta";
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
       <SelectedProjects />
       <SignatureData />
       <Testimonials />
+      <WhyWorkWithMe />
       <FinalCta />
     </>
   );
